@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../assets/img/v627-aew-43-technologybackground.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.guess input{
+    margin: 400px 600px;
+    padding: 30px;
+    border-radius: 50px;
+}
+.guess{
+    width: 600px;
+}
+.btn{
+    background-color: #000838;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.result{
+    background-color: #9a00c0;
+    padding: 30px;
+    border-radius: 20px;
+    
+}
